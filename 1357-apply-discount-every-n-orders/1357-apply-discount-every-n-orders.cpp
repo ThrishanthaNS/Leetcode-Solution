@@ -12,7 +12,6 @@ int customer=0;
     }
     
     double getBill(vector<int> product, vector<int> amount) {
-
         customer++;
         double bill=0;
         for(int i=0;i<product.size();i++){
