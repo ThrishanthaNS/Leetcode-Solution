@@ -19,9 +19,9 @@ public:
             }
         }
         int limit=100000;
-        long long ans=1LL*max1*max2*limit;
-        ans=max(ans,1LL*min1*min2*limit);
-        ans=max(ans,1LL*min1*max1*-limit);
-        return ans;
+        long long case1=1LL*max1*max2*limit;
+        long long case2=1LL*min1*min2*limit;
+        long long case3=1LL*min1*max1*-limit;
+        return max({case1,case2,case3});
     }
 };
